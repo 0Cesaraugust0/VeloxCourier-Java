@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_1.xsd"
+             version="3.1">
+  <persistence-unit name="VeloxPU" transaction-type="JTA">
+    <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+    <jta-data-source>java:/jdbc/VeloxDS</jta-data-source>
+
+    <class>pe.velox.courier.domain.Zone</class>
+    <class>pe.velox.courier.domain.District</class>
+    <class>pe.velox.courier.domain.Origin</class>
+    <class>pe.velox.courier.domain.Store</class>
+    <class>pe.velox.courier.domain.Courier</class>
+    <class>pe.velox.courier.domain.Order</class>
+    <class>pe.velox.courier.domain.StorePayment</class>
+    <class>pe.velox.courier.domain.CourierPayment</class>
+    <class>pe.velox.courier.domain.UserAccount</class>
+
+    <properties>
+      <property name="jakarta.persistence.schema-generation.database.action" value="none"/>
+      <property name="hibernate.dialect" value="org.hibernate.dialect.SQLServerDialect"/>
+      <property name="hibernate.show_sql" value="false"/>
+      <property name="hibernate.format_sql" value="false"/>
+      <property name="hibernate.jdbc.time_zone" value="America/Lima"/>
+    </properties>
+  </persistence-unit>
+</persistence>

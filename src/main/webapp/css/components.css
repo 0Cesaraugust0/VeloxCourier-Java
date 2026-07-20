@@ -1,0 +1,353 @@
+/* ============================================================
+   components.css — Cards, badges, botones, avatares, misc
+   CourierAdmin · Sistema de gestión interna
+   ============================================================ */
+
+/* ── Card genérica ── */
+.card {
+  background: var(--color-bg-primary);
+  border: 0.5px solid var(--color-border-tertiary);
+  border-radius: var(--radius-lg);
+  padding: 0;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.card-head {
+  padding: 14px 16px;
+  border-bottom: 0.5px solid var(--color-border-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-title {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ── Botones ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: var(--radius-md);
+  border: 0.5px solid var(--color-border-secondary);
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--color-text-primary);
+  transition: background 0.15s;
+}
+
+.btn:hover {
+  background: var(--color-bg-secondary);
+}
+
+.btn-primary {
+  background: var(--color-blue);
+  color: #fff;
+  border-color: var(--color-blue);
+}
+
+.btn-primary:hover {
+  background: #0C447C;
+}
+
+.btn-danger {
+  background: transparent;
+  color: var(--color-red-text);
+  border-color: #F09595;
+}
+
+.btn-danger:hover {
+  background: var(--color-red-bg);
+}
+
+.btn-sm {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+/* ── Badges de estado ── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.badge.entregado    { background: var(--color-green-bg);  color: var(--color-green-text); }
+.badge.no-entregado { background: var(--color-red-bg);    color: var(--color-red-text); }
+.badge.ausente      { background: var(--color-amber-bg);  color: var(--color-amber-text); }
+.badge.pendiente    { background: var(--color-blue-bg);   color: var(--color-blue-text); }
+.badge.asignado     { background: var(--color-purple-bg); color: var(--color-purple-text); }
+
+/* ── Colores de balance ── */
+.balance-pos  { color: var(--color-green);     font-weight: 500; }
+.balance-neg  { color: var(--color-red-text);  font-weight: 500; }
+.balance-zero { color: var(--color-text-secondary); }
+
+/* ── Avatar circular ── */
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.av-blue   { background: var(--color-blue-bg);   color: var(--color-blue); }
+.av-teal   { background: #E1F5EE;                color: #0F6E56; }
+.av-purple { background: var(--color-purple-bg); color: var(--color-purple-text); }
+.av-amber  { background: var(--color-amber-bg);  color: var(--color-amber-text); }
+
+/* ── Tarjeta de motorizado ── */
+.moto-card {
+  background: var(--color-bg-primary);
+  border: 0.5px solid var(--color-border-tertiary);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+
+.moto-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.moto-name {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.moto-phone {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+/* ── Barra de progreso ── */
+.progress-bar-wrap {
+  margin-top: 8px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  margin-bottom: 4px;
+}
+
+.progress-bar {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--color-bg-secondary);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 3px;
+}
+
+.fill-green { background: var(--color-green); }
+.fill-red   { background: var(--color-red); }
+.fill-amber { background: var(--color-amber); }
+
+/* ── Mini stats (entregado / no entregado / ausente) ── */
+.stat-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.stat-mini {
+  flex: 1;
+  text-align: center;
+  padding: 6px;
+  border-radius: var(--radius-md);
+  font-size: 11px;
+}
+
+.stat-mini .num {
+  font-size: 16px;
+  font-weight: 500;
+  display: block;
+}
+
+.stat-mini.g { background: var(--color-green-bg); color: var(--color-green-text); }
+.stat-mini.r { background: var(--color-red-bg);   color: var(--color-red-text); }
+.stat-mini.a { background: var(--color-amber-bg); color: var(--color-amber-text); }
+
+/* ── Evidencias ── */
+.ev-card {
+  background: var(--color-bg-primary);
+  border: 0.5px solid var(--color-border-tertiary);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+
+.ev-title {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: var(--color-text-secondary);
+}
+
+.ev-num {
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.ev-change {
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.ev-up   { color: var(--color-green); }
+.ev-down { color: var(--color-red-text); }
+
+/* ── Panel de asignación ── */
+.assign-pool {
+  background: var(--color-bg-primary);
+  border: 0.5px solid var(--color-border-tertiary);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.assign-head {
+  padding: 12px 16px;
+  border-bottom: 0.5px solid var(--color-border-tertiary);
+  font-size: 13px;
+  font-weight: 500;
+  background: var(--color-bg-secondary);
+}
+
+.assign-list {
+  padding: 8px;
+}
+
+.assign-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: var(--radius-md);
+  margin-bottom: 4px;
+  border: 0.5px solid var(--color-border-tertiary);
+}
+
+.assign-item:hover {
+  background: var(--color-bg-secondary);
+}
+
+.assign-info   { font-size: 12px; }
+.assign-code   { font-weight: 500; font-size: 13px; }
+.assign-dest   { color: var(--color-text-secondary); }
+
+/* ── Notificación flotante ── */
+.notification {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--color-blue);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  display: none;
+  z-index: 999;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+
+/* ── Lógica de saldo (texto descriptivo) ── */
+.saldo-info {
+  padding: 14px 16px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+.saldo-info strong {
+  color: var(--color-text-primary);
+}
+
+/* ── Chips de tienda (filtro adicional en Clientes) ── */
+.chip-tienda {
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border-secondary);
+  background: var(--color-bg-primary);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.chip-tienda:hover {
+  border-color: var(--color-blue);
+  color: var(--color-blue-text);
+}
+.chip-tienda.active {
+  background: var(--color-blue);
+  border-color: var(--color-blue);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ── Badges de estado de pago (Caja) ── */
+.badge-pago-si,
+.badge-pago-no {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.badge-pago-si {
+  background: var(--color-green-bg);
+  color: var(--color-green-text);
+}
+.badge-pago-no {
+  background: var(--color-red-bg);
+  color: var(--color-red-text);
+}
+
+/* ── Botón "Marcar pagado" (Caja) ── */
+.btn-pagar {
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-blue);
+  background: var(--color-blue);
+  color: #fff;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+.btn-pagar:hover { opacity: 0.85; }
+
+/* ── Botones de filtro rápido (Hoy/Ayer/etc) con estado activo ── */
+.btn.active {
+  background: var(--color-blue);
+  color: #fff;
+  border-color: var(--color-blue);
+  font-weight: 600;
+}
